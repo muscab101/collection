@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+}
+
+
+
+.kuli {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.kuli img {
+    height: 380px;
+    width: 250px;
+}
+
+.kuli h3 {
+    font-size: 13px;
+    margin-top: 14px;
+}
+
+.box1 {
+    line-height: 5px;
+}
+
+.kuli i {
+    color: rgb(255, 197, 91);
+    
+}
+
+.status {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.status img {
+    width: 600px;
+    height: 700px;
+    transition: 0.8s;
+    
+}
+.status1 {
+    position: relative;
+}
+
+.status-buttons {
+    position: absolute;
+    top: 600px;
+    left: 50px;
+}
+
+
+
+
+
+.update input:focus {
+    outline: none;
+}
+
+
+
+@media screen and (max-width:600px) {
+     .kuli {
+    display: block;
+    justify-content: center;
+    margin: 3rem 0;
+    
+    
+}
+.kuli img {
+    height: 340px;
+    width: 200px;
+}
+.box1 i {
+    display: none;
+}
+}
